@@ -7,7 +7,7 @@ I'm a developer from **Alexandria, Egypt 🇪🇬**, passionate about technology
 
 - 💻 Interested in Software Engineering & Web Development.
 - 🌐 Building projects with JavaScript and modern web technologies.
-- 🔐 Studenf of Cybersecurity, Bug Bounty Hunting.
+- 🔐 Student of Cybersecurity, Bug Bounty Hunting.
 - 🐧 Linux User — Fedora Linux + Hyprland.
 - 🚀 Always learning, experimenting, and building something new.
 
