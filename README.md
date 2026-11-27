@@ -14,7 +14,7 @@ I'm a developer from **Alexandria, Egypt 🇪🇬**, passionate about technology
 ---
 <div align="center">
 
-### Programming Languages
+### My Stack
 
 <p align="center">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
@@ -30,8 +30,6 @@ I'm a developer from **Alexandria, Egypt 🇪🇬**, passionate about technology
     <img src="https://skillicons.dev/icons?i=nodejs" alt="Nodejs" />
   </a>
 </p>
-
-### Tools & Environment
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,discordjs,git,github,vscode" alt="Tools and Environment" />
