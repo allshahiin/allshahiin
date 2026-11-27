@@ -30,8 +30,6 @@ I'm a developer from **Alexandria, Egypt 🇪🇬**, passionate about technology
     <img src="https://skillicons.dev/icons?i=nodejs" alt="Nodejs" />
   </a>
 </p>
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=linux,discordjs,git,github,vscode" alt="Tools and Environment" />
 </p>
 
